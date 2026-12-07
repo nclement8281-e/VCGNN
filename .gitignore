@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+results/*
+!results/.gitkeep
+
+# Local research data and generated artifacts are distributed separately.
+/data/
+/splitting/original_test/*.csv
+/presentation_assets/
+/publication_plots/outputs/
+*.pth
+*.pt
+.env
+.env.*
+*.pem
+*.key
